@@ -1,6 +1,6 @@
 import PhotoSwipeComponent from './PhotoSwipe.vue'
 
-let $vm
+var $vm
 
 export default {
     install (Vue) {
