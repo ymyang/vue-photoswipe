@@ -83,15 +83,15 @@
                 shareEl: false,
                 tapToClose: true
             }) {
-                const opts = Object.assign({
+                var opts = Object.assign({
                     index: index,
                     getThumbBoundsFn (index) {
-                        const thumbnail = document.querySelectorAll('.preview-img-item')[index]
-                        const pageYScroll = window.pageYOffset
+                        var thumbnail = document.querySelectorAll('.preview-img-item')[index]
+                        var pageYScroll = window.pageYOffset
                                 || document.documentElement.scrollTop
                                 || document.body.scrollTop
                                 || 0
-                        const rect = thumbnail.getBoundingClientRect()
+                        var rect = thumbnail.getBoundingClientRect()
                         return {
                             x: rect.left,
                             y: rect.top + pageYScroll,
